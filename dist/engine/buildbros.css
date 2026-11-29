@@ -5,3 +5,8 @@ html.bb-no-gl,html.bb-no-gl body{height:auto!important;min-height:100%;overflow:
 .bb-fallback .bb-project{display:block;max-width:48rem;margin-top:3vh}.bb-fallback .bb-project img{width:100%;display:block;border-radius:2px}.bb-note{font-size:.85rem!important;margin-top:2.5rem}.bb-entered .bb-intro{display:none}.bb-home-content{display:none}.bb-entered .bb-home-content{display:block}@keyframes bb-eye{0%,100%{transform:translateX(0)}42%{transform:translateX(4px)}70%{transform:translateX(-3px)}}@media(prefers-reduced-motion:reduce){.bb-intro .js-eyes-normal{animation:none}}
 
 .bb-no-gl body>*:not(.bb-fallback):not(script):not(style){display:none!important}
+
+/* Visible only while the document is in browser fullscreen. */
+.bb-exit-fullscreen[hidden]{display:none!important}
+.bb-exit-fullscreen,.bb-no-gl body>.bb-exit-fullscreen:not([hidden]){position:fixed;display:block;z-index:100001;right:max(.75rem,env(safe-area-inset-right));bottom:max(.75rem,env(safe-area-inset-bottom));min-height:44px;padding:.45rem .8rem;border:1px solid #ffffff59;border-radius:999px;background:#191818e8;color:#fff;font:13px/1.2 'Neue Montreal',Arial,sans-serif;cursor:pointer}
+.bb-exit-fullscreen:focus-visible{outline:2px solid #fff;outline-offset:3px}
